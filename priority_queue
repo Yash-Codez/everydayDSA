@@ -1,0 +1,2 @@
+priority_queue<tuple<int,int,int>,vector<int,int,int>,greater<int,int,int>>   ///min-heap
+priority_queue<tuple<int,int,int>>  ///max heap  returns max value
